@@ -48,12 +48,12 @@ Total: **28,364** lines of code across **104** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-28 | 0 | 0 | 7 | 0 | 1 | 0 |
-| 90d | 2026-09-28 | 0 | 2 | 8 | 0 | 1 | 2 |
-| last180d | 2026-06-30 | 0 | 22 | 8 | 0 | 2 | 22 |
-| 360d | 2026-01-01 | 17 | 134 | 8 | 1 | 2 | 338 |
-| last720d | 2025-01-06 | 17 | 134 | 8 | 1 | 2 | 472 |
+| 30d | 2026-11-28 | 0 | 0 | 2 | 0 | 1 | 0 |
+| last60d | 2026-10-29 | 0 | 0 | 7 | 0 | 1 | 0 |
+| 90d | 2026-09-29 | 0 | 2 | 8 | 0 | 1 | 2 |
+| last180d | 2026-07-01 | 0 | 22 | 8 | 0 | 2 | 22 |
+| 360d | 2026-01-02 | 17 | 134 | 8 | 1 | 2 | 338 |
+| last720d | 2025-01-07 | 17 | 134 | 8 | 1 | 2 | 472 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for tori-cli lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:25:19Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:21:31Z._
